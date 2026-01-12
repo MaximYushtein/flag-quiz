@@ -1,0 +1,43 @@
+h1{
+    text-shadow: 0 0 15px rgb(24, 76, 233);
+    color: gold;
+    font-family: 'Bungee', sans-serif;
+}
+h2{
+    background-color: aqua;
+    border-radius: 10px;
+    border: 2px  solid rgba(255, 217, 0, 0.93);
+    display: inline-block;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Bungee', sans-serif;
+}
+img{
+height: 200px;
+margin: 10px;
+}
+body{
+    text-align: center;
+   background-image: url(bg.jpgd.jpeg);
+}
+h3{
+    background-color: aqua;
+    border-radius: 10px;
+    border: 2px  solid rgba(255, 217, 0, 0.93);
+    display: inline-block;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Bungee', sans-serif;
+}
+button{
+    margin: auto ;
+    background-color: aqua;
+    border-radius: 10px;
+    border: 2px  solid rgba(255, 217, 0, 0.93);
+    display: block;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;font-family: 'Open Sans', sans-serif;
+}
